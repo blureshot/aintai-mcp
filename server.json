@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blureshot/aintai-mcp",
+  "title": "aintAI Text Analysis",
+  "description": "Measure readability, sentence rhythm, lexical diversity and context usage locally.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aintai.io/",
+  "repository": {
+    "url": "https://github.com/blureshot/aintai-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/blureshot/aintai-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
